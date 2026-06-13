@@ -1,0 +1,1 @@
+{"version":3,"file":"course-offering.entity.d.ts","sourceRoot":"","sources":["course-offering.entity.ts"],"names":[],"mappings":"AAEA;;GAEG;AACH,qBACa,YAAY;IAEvB,EAAE,EAAE,MAAM,CAAC;IAGX,IAAI,EAAE,MAAM,CAAC;IAGb,KAAK,EAAE,MAAM,CAAC;CACf;AAED;;GAEG;AACH,qBACa,oBAAoB;IAE/B,EAAE,EAAE,MAAM,CAAC;IAGX,QAAQ,EAAE,MAAM,CAAC;IAIjB,MAAM,EAAE,YAAY,CAAC;IAGrB,YAAY,EAAE,MAAM,CAAC;CACtB"}

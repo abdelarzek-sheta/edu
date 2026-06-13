@@ -1,0 +1,37 @@
+{
+  "name": "university-notifications-service",
+  "version": "1.0.0",
+  "description": "Notifications module for University Management System — FCM push, email templates, in-app notifications, and scheduled reminders",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main"
+  },
+  "dependencies": {
+    "@nestjs/bull": "^10.2.0",
+    "@nestjs/common": "^10.4.0",
+    "@nestjs/config": "^3.2.0",
+    "@nestjs/core": "^10.4.0",
+    "@nestjs/passport": "^10.0.3",
+    "@nestjs/platform-express": "^10.4.0",
+    "@nestjs/schedule": "^4.1.0",
+    "@nestjs/swagger": "^7.4.0",
+    "@nestjs/typeorm": "^10.0.2",
+    "bull": "^4.16.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "firebase-admin": "^12.4.0",
+    "nodemailer": "^6.9.15",
+    "pg": "^8.12.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.4.5",
+    "@types/nodemailer": "^6.4.16",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  }
+}

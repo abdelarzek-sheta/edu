@@ -1,0 +1,1 @@
+{"version":3,"file":"assignment.entity.d.ts","sourceRoot":"","sources":["assignment.entity.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,oBAAoB,EAAE,MAAM,uCAAuC,CAAC;AAE7E;;;;;GAKG;AACH,qBACa,gBAAgB;IAE3B,EAAE,EAAE,MAAM,CAAC;IAGX,UAAU,EAAE,MAAM,CAAC;IAInB,QAAQ,EAAE,oBAAoB,CAAC;IAG/B,KAAK,EAAE,MAAM,CAAC;IAGd,OAAO,EAAE,IAAI,CAAC;CACf"}

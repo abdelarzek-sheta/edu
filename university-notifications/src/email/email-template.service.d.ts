@@ -1,0 +1,85 @@
+import { ConfigService } from '@nestjs/config';
+export declare class EmailTemplateService {
+    private readonly config;
+    private readonly primaryColor;
+    private readonly logoUrl;
+    private readonly appName;
+    constructor(config: ConfigService);
+    private wrap;
+    gradePosted(ctx: {
+        fullName: string;
+        courseCode?: string;
+        courseTitle?: string;
+        gradeLetter?: string;
+        gradeNumeric?: number;
+        offeringId?: string;
+        actionUrl: string;
+    }): string;
+    assignmentDue(ctx: {
+        fullName: string;
+        assignmentTitle?: string;
+        courseTitle?: string;
+        dueDate?: string;
+        hoursUntilDue?: number;
+        actionUrl: string;
+    }): string;
+    assignmentGraded(ctx: {
+        fullName: string;
+        assignmentTitle?: string;
+        courseTitle?: string;
+        pointsAwarded?: number;
+        maxPoints?: number;
+        feedback?: string;
+        actionUrl: string;
+    }): string;
+    paymentDue(ctx: {
+        fullName: string;
+        invoiceTitle?: string;
+        amount?: number;
+        currency?: string;
+        dueDate?: string;
+        actionUrl: string;
+    }): string;
+    paymentConfirmed(ctx: {
+        fullName: string;
+        invoiceTitle?: string;
+        amount?: number;
+        currency?: string;
+        actionUrl: string;
+    }): string;
+    meetingScheduled(ctx: {
+        fullName: string;
+        meetingTitle?: string;
+        courseTitle?: string;
+        startTime?: string;
+        platform?: string;
+        actionUrl: string;
+    }): string;
+    requestUpdate(ctx: {
+        fullName: string;
+        requestType?: string;
+        status?: string;
+        note?: string;
+        actionUrl: string;
+    }): string;
+    generic(ctx: {
+        fullName: string;
+        title: string;
+        body?: string;
+        actionUrl: string;
+    }): string;
+    otpCode(ctx: {
+        fullName: string;
+        otp: string;
+        purpose: string;
+        expiresInMinutes: number;
+    }): string;
+    welcome(ctx: {
+        fullName: string;
+        role: string;
+        email: string;
+        tempPassword?: string;
+        loginUrl: string;
+    }): string;
+}
+//# sourceMappingURL=email-template.service.d.ts.map
